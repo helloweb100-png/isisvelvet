@@ -139,6 +139,7 @@ h3{ font-size:1.35rem; line-height:1.2; }
 /* ---------- Cargador ---------- */
 #loader{ position:fixed; inset:0; z-index:9999; display:grid; place-items:center; overflow:hidden; animation:loaderOut .01s linear 2.3s forwards; }
 [hidden]{ display:none !important; }
+html:not(.js) #searchBtn,html:not(.js) #orderBtn,html:not(.js) #orderFab,html:not(.js) .shop-search{ display:none; }
 #loader[hidden]{ display:none; }
 #loader::before,#loader::after{
   content:""; position:absolute; top:0; bottom:0; width:50.5%;
